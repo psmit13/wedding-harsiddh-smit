@@ -23,7 +23,7 @@
     "Bhagwan Swaminarayan": "ભગવાન સ્વામિનારાયણ",
     "Guruhari Pramukh Swami Maharaj": "ગુરુહરિ પ્રમુખસ્વામી મહારાજ",
     "Pragat Guruhari Mahant Swami Maharaj": "પ્રગટ ગુરુહરિ મહંતસ્વામી મહારાજ",
-    "<b>Son of</b>Jitendrakumar Patel &amp; Indiraben Patel": "<b>પુત્ર</b>જીતેન્દ્રકુમાર પટેલ અને ઇન્દિરાબેન પટેલ",
+    "Jitendrakumar &amp; Indiraben Patel": "જીતેન્દ્રકુમાર અને ઇન્દિરાબેન પટેલ",
     "<b>Granddaughter of</b>Ramanlal &amp; Savitaben Prajapati": "<b>પૌત્રી</b>રમણલાલ અને સવિતાબેન પ્રજાપતિ",
     "weds": "&amp;",
     "Join us": "પધારશો",
