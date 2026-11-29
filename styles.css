@@ -468,3 +468,4 @@ html:lang(gu) .pg-lagna .lg-couple>.script{font-family:var(--display);font-style
 .pg-manglik .mg{padding-bottom:calc(3svh + env(safe-area-inset-bottom))}
 .pg-manglik .mg>.mw-venue.pg-foot{position:static;margin:0;padding-top:0}
 .pg-manglik .mw-date.mw-date-end{margin-top:5cqw}
+.pg-manglik .mg>.mw-venue.pg-foot{width:auto;margin:0 -5cqw;font-size:2.9cqw;letter-spacing:.04em;line-height:1.5;white-space:nowrap}
