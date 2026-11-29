@@ -197,7 +197,7 @@
 
   /* ---------- RSVP ---------- */
   const form = $("#rsvp-form"), msg = $("#form-msg");
-  const boxAttend = $("#if-attending"), boxBus = $("#if-bus");
+  const boxAttend = $("#if-attending"), boxBus = $("#if-bus"); if (!form) return;
   const val = n => { const el = form.elements[n]; return el ? (el.value ?? "").toString().trim() : ""; };
 
   function sync() {
