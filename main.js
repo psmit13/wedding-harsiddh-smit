@@ -8,26 +8,26 @@
     "Shree Swaminarayano Vijayate": "શ્રી સ્વામિનારાયણો વિજયતે",
     "Manglik Prasang": "માંગલિક પ્રસંગ",
     "days": "દિવસ", "hours": "કલાક", "minutes": "મિનિટ", "seconds": "સેકન્ડ",
-    "Jitendrakumar &amp;": "જીતેન્દ્રકુમાર અને",
-    "Indiraben Patel": "ઇન્દિરાબેન પટેલ",
-    "request the honour of your presence at the Manglik Prasang of our beloved son": "અમારા વહાલા દીકરાના માંગલિક પ્રસંગે પધારવા આપને ભાવભર્યું આમંત્રણ",
+    "Kalpeshkumar &amp;": "કલ્પેશકુમાર અને",
+    "Manishaben Prajapati": "મનીષાબેન પ્રજાપતિ",
+    "request the honour of your presence at the Manglik Prasang of our beloved daughter": "અમારી વહાલી દીકરીના માંગલિક પ્રસંગે પધારવા આપને ભાવભર્યું આમંત્રણ",
     "Smit": "સ્મિત", "Harsiddh": "હરસિધ્ધ",
     "January 21st, 2027": "૨૧ જાન્યુઆરી, ૨૦૨૭",
     "Ganesh Sthapan | Mandva Muhrat": "ગણેશ સ્થાપન | મંડપ મુહૂર્ત",
     "Ganesh Sthapan · Mandva Muhrat": "ગણેશ સ્થાપન · મંડપ મુહૂર્ત",
     "Pithi Ceremony": "પીઠી",
-    "7:00 AM": "સવારે ૭:૦૦", "8:00 AM": "સવારે ૮:૦૦", "9:00 AM": "સવારે ૯:૦૦", "10:30 AM": "સવારે ૧૦:૩૦", "11:00 AM": "સવારે ૧૧:૦૦", "12:30 PM": "બપોરે ૧૨:૩૦",
+    "7:00 AM": "સવારે ૭:૦૦", "8:00 AM": "સવારે ૮:૦૦", "6:00 AM": "સવારે ૬:૦૦", "9:00 AM": "સવારે ૯:૦૦", "10:30 AM": "સવારે ૧૦:૩૦", "11:00 AM": "સવારે ૧૧:૦૦", "11:30 AM": "સવારે ૧૧:૩૦", "3:00 PM": "બપોરે ૩:૦૦", "12:30 PM": "બપોરે ૧૨:૩૦",
     "BAPS Shri Swaminarayan Mandir<br>Sarangpur": "બી.એ.પી.એસ. શ્રી સ્વામિનારાયણ મંદિર<br>સારંગપુર",
     "Lagna": "લગ્ન",
     "with the grace and blessings of": "શુભ આશીર્વાદ",
     "Bhagwan Swaminarayan": "ભગવાન સ્વામિનારાયણ",
     "Guruhari Pramukh Swami Maharaj": "ગુરુહરિ પ્રમુખસ્વામી મહારાજ",
     "Pragat Guruhari Mahant Swami Maharaj": "પ્રગટ ગુરુહરિ મહંતસ્વામી મહારાજ",
-    "<b>Grandson of</b>Late Ratilalbhai Patel &amp; Late Taraben Patel": "<b>પૌત્ર</b>સ્વ. રતિલાલભાઈ પટેલ અને સ્વ. તારાબેન પટેલ",
-    "<b>Daughter of</b>Kalpeshbhai &amp; Manishaben Prajapati": "<b>પુત્રી</b>કલ્પેશભાઈ અને મનીષાબેન પ્રજાપતિ",
+    "<b>Son of</b>Jitendrakumar Patel &amp; Indiraben Patel": "<b>પુત્ર</b>જીતેન્દ્રકુમાર પટેલ અને ઇન્દિરાબેન પટેલ",
+    "<b>Granddaughter of</b>Ramanlal &amp; Savitaben Prajapati": "<b>પૌત્રી</b>રમણલાલ અને સવિતાબેન પ્રજાપતિ",
     "weds": "&amp;",
     "Join us": "પધારશો",
-    "Jaan Prasthan": "જાન પ્રસ્થાન",
+    "Jaan Aagman": "જાન આગમન", "Viday": "વિદાય",
     "Hasta Melāp": "હસ્તમેળાપ",
     "Scroll": "સ્ક્રોલ કરો",
     "The venue": "સ્થળ",
@@ -186,7 +186,7 @@
   } else $$(".reveal").forEach(el => el.classList.add("in"));
 
   /* ---------- countdown to 21 Jan 2027, 8:00 AM India time ---------- */
-  const target = Date.parse("2027-01-21T08:00:00+05:30");
+  const target = Date.parse("2027-01-21T06:00:00+05:30");
   const cd = $("#countdown");
   function tick() {
     let d = Math.max(0, target - Date.now());
