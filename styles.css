@@ -313,7 +313,7 @@ input:focus-visible{border-color:var(--gold);box-shadow:0 0 0 3px rgba(176,130,4
 .pg-cover .mg,.pg-manglik .mg,.pg-lagna .mg{justify-content:space-between;padding:calc(4svh + env(safe-area-inset-top)) 7cqw calc(6svh + env(safe-area-inset-bottom))}
 .pg-cover .mg{padding-bottom:calc(11svh + env(safe-area-inset-bottom))}
 .mg-hdr{position:static}
-.mg-hdr .shree{margin:0}.mg-hdr .mg-ganesh{display:block;width:38cqw;height:auto;margin:0 auto}
+.mg-hdr .shree{margin:0}.mg-hdr .mg-ganesh{display:block;width:38cqw;height:auto;margin:0 auto}.mg-hdr .mg-glogo{display:block;height:10cqw;width:auto;margin:0 auto 1.6cqw}
 .cv-top{display:flex;justify-content:center}
 .cv-logo{width:14cqw}
 .mg .title-caps{margin-top:0}
