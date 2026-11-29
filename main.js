@@ -5,6 +5,10 @@
 
   /* ---------- language toggle (English / Gujarati) ---------- */
   const GU = {
+    "Tuesday, January 19th, 2027": "મંગળવાર, ૧૯ જાન્યુઆરી, ૨૦૨૭",
+    "Ganesh Sthapan": "ગણેશ સ્થાપન", "At our residence": "અમારા નિવાસ સ્થાને", "Mandap Muhurat": "મંડપ મૂહુર્ત", "Mameru": "મામેરું", "Bhojan Samarambh": "ભોજન સમારંભ", "Grah Shanti": "ગ્રહશાંતિ", "Ras Garba": "રાસ ગરબા",
+    "9:30 AM": "સવારે ૯:૩૦", "1:00 PM": "બપોરે ૧:૦૦", "7:00 PM": "સાંજે ૭:૦૦",
+    "Parampara Party Plot<br>Opposite Cargo Motors<br>Gandhinagar–Mansa Highway, Gandhinagar": "પરંપરા પાર્ટી પ્લોટ<br>કાર્ગો મોટર્સની સામે<br>ગાંધીનગર-માણસા હાઈવે, ગાંધીનગર",
     "Shree Swaminarayano Vijayate": "શ્રી સ્વામિનારાયણો વિજયતે",
     "Manglik Prasang": "માંગલિક પ્રસંગ",
     "days": "દિવસ", "hours": "કલાક", "minutes": "મિનિટ", "seconds": "સેકન્ડ",
@@ -185,8 +189,8 @@
     $$(".reveal").forEach((el, i) => { el.style.transitionDelay = (i % 4) * 90 + "ms"; io.observe(el); });
   } else $$(".reveal").forEach(el => el.classList.add("in"));
 
-  /* ---------- countdown to 21 Jan 2027, 8:00 AM India time ---------- */
-  const target = Date.parse("2027-01-21T06:00:00+05:30");
+  /* ---------- countdown to 19 Jan 2027, 9:00 AM India time ---------- */
+  const target = Date.parse("2027-01-19T09:00:00+05:30");
   const cd = $("#countdown");
   function tick() {
     let d = Math.max(0, target - Date.now());
