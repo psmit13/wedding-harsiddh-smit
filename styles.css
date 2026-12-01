@@ -481,3 +481,11 @@ html:lang(gu) .pg-lagna .lg-couple>.script{font-family:var(--display);font-style
 .pg-lagna .mw-date{font-size:5.4cqw;margin-bottom:6cqw}
 .pg-lagna .lg-times{margin:0}
 .pg-lagna .mw-date{margin-bottom:9.5cqw}
+
+/* couple photo slider */
+.couple-slider{width:100vw;margin:clamp(28px,6svh,56px) 0 0;position:relative;left:50%;transform:translateX(-50%);overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.couple-slider .cs-track{display:flex;width:max-content;margin:0;padding:0;list-style:none;animation:cs-left 38s linear infinite;will-change:transform}
+.couple-slider .cs-slide{flex:none;width:clamp(180px,56vw,250px);aspect-ratio:4/5;margin-right:14px;border-radius:999px 999px 18px 18px;overflow:hidden;border:1px solid rgba(170,125,60,.55);box-shadow:0 10px 26px rgba(80,55,20,.16);background:#efe6d6}
+.couple-slider .cs-slide img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 22%}
+@keyframes cs-left{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.couple-slider .cs-track{animation:none}.couple-slider{overflow-x:auto}}
