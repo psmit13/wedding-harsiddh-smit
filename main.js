@@ -189,8 +189,8 @@
     $$(".reveal").forEach((el, i) => { el.style.transitionDelay = (i % 4) * 90 + "ms"; io.observe(el); });
   } else $$(".reveal").forEach(el => el.classList.add("in"));
 
-  /* ---------- countdown to 19 Jan 2027, 9:00 AM India time ---------- */
-  const target = Date.parse("2027-01-19T09:00:00+05:30");
+  /* ---------- countdown to 19 Jan 2027, 6:00 AM India time ---------- */
+  const target = Date.parse("2027-01-21T06:00:00+05:30");
   const cd = $("#countdown");
   function tick() {
     let d = Math.max(0, target - Date.now());
