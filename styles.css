@@ -493,3 +493,8 @@ html:lang(gu) .pg-lagna .lg-couple>.script{font-family:var(--display);font-style
 .couple-slider{left:auto;transform:none;margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw);max-width:none}
 
 .venue-block .couple-slider{width:calc(100% + 56px);max-width:none;left:auto;transform:none;margin-left:-28px;margin-right:-28px}
+
+.venue-block{padding-bottom:0}
+.venue-block .couple-slider{margin-top:clamp(22px,4svh,36px);margin-bottom:0}
+.couple-slider .cs-slide{width:clamp(120px,38vw,170px);margin-right:10px}
+.foot{padding-top:20px}
