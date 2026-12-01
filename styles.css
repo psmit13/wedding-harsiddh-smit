@@ -490,4 +490,7 @@ html:lang(gu) .pg-lagna .lg-couple>.script{font-family:var(--display);font-style
 @keyframes cs-left{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 @media (prefers-reduced-motion:reduce){.couple-slider .cs-track{animation:none}.couple-slider{overflow-x:auto}}
 
-.couple-slider{left:auto;transform:none;margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw);max-width:none}
+.venue-block{padding-bottom:0}
+.couple-slider{margin-top:clamp(22px,4svh,36px);margin-bottom:0}
+.couple-slider .cs-slide{width:clamp(120px,38vw,170px);margin-right:10px}
+.foot{padding-top:20px}
